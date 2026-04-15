@@ -88,3 +88,9 @@ The project operates under a classic tiered server structure:
 <div align="center">
 <b>High-performance backend logic for modern games.</b>
 </div>
+
+
+## Contributors
+
+- Tunahan Coşgun — <info@tunahancosgun.dev>
+- Duygu Durmuş — <duygudurmus12@gmail.com>
